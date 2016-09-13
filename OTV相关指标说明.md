@@ -51,3 +51,4 @@ TA%计算如下
 
 TA 1+Reach=50万(TA UV)/300万(TA Universe) *100% = 16.7%
 
+IGRP=550万(TA PV)/300万(TA Universe) * 100 = 183
