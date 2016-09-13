@@ -26,7 +26,7 @@
 
 * TA 3+ Reach%：看过三次及三次以上广告的目标人群占TA universe人群的比例。
 
-        计算公式：TA 3+Reach%=TA UV/TA universe *100%
+        计算公式：TA 3+Reach%=3次TA UV/TA universe *100%
 
 * IGRP：互联网总收视点/毛评点/总收视率/毛收视率
 
