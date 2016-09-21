@@ -17,11 +17,11 @@
 
 例如，某个广告主的做春季推广活动，通过amnet在优酷、腾讯、爱奇艺上投放了15秒的OTV广告，那么可设置如下：    
 优酷     
-http://www.xxxx.com?utm_source=amnet&utm_medium=youku&utm_term=&utm_content=15s&utm_campaign=spring_sale    
+`http://www.xxxx.com?utm_source=amnet&utm_medium=youku&utm_term=&utm_content=15s&utm_campaign=spring_sale`    
 腾讯    
-http://www.xxxx.com?utm_source=amnet&utm_medium=tencent&utm_term=&utm_content=15s&utm_campaign=spring_sale    
+`http://www.xxxx.com?utm_source=amnet&utm_medium=tencent&utm_term=&utm_content=15s&utm_campaign=spring_sale`    
 爱奇艺    
-http://www.xxxx.com?utm_source=amnet&utm_medium=iqiyi&utm_term=&utm_content=15s&utm_campaign=spring_sale    
+`http://www.xxxx.com?utm_source=amnet&utm_medium=iqiyi&utm_term=&utm_content=15s&utm_campaign=spring_sale`    
 
 **注：**
 * [网址构建工具](https://support.google.com/analytics/answer/1033867?hl=zh-Hans)
